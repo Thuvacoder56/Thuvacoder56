@@ -33,5 +33,5 @@ I work in retail alongside my studies. It taught me to stay calm when things get
 
 ## Get in touch
 
-- LinkedIn: [your-linkedin-link]
-- Email: [your-email]
+- LinkedIn: []
+- Email: [thuvathuva336@gmail.com]

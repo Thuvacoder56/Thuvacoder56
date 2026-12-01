@@ -1,4 +1,4 @@
-# Hi, I'm [Thuvarakan Iraveenthiran] 👋
+# Hi, I'm [Thuvarakan Iraveenthiran] 
 
 I'm a second-year BSc (Hons) Computer Science student at the University of Chester. I like taking what I learn in lectures and turning it into small projects, because that's where things actually click for me.
 
